@@ -1,0 +1,15 @@
+name: hw3-602
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - matplotlib
+  - pyngrok
+  - seaborn
+  - plotly
+  - streamlit
+  - pandas
+  - ipykernel
+  - nbformat[version='>=4.2.0']
+  - kagglehub
+prefix: /home/ehorishny/miniconda3/envs/hw3-602
